@@ -1,0 +1,73 @@
+Staunton — music credits and licences
+=====================================
+
+All music files are 22050 Hz, mono, 16-bit PCM WAV, prepared as
+seamless loops for the in-game music switcher (v1.91). Tracks 2-5
+are excerpts: each is the opening of the piece, with the last
+seconds crossfaded into the head so the loop point is inaudible
+(crossfade length and loudness figures are in the conversion
+report kept with the project). Loudness was matched to track 1 by
+RMS (within 1 dB) with peaks kept at or below -1 dBFS.
+
+Track 1 — "Staunton Theme" (music.wav)
+  Project-generated: synthesised programmatically for Staunton on
+  25 Nov 2026 (v1.6) — a 64-second A-minor loop of pads and sparse
+  plucked notes, seamless. No third-party samples, loops, recordings
+  or sound libraries were used.
+
+Sound effects (move.wav, capture.wav, check.wav, end.wav)
+  Project-generated: synthesised programmatically for Staunton on
+  25 Nov 2026 (v1.5) — a soft wooden tok, a lower thud, a two-note
+  ping and a three-note finish. No third-party samples, loops,
+  recordings or sound libraries were used.
+
+Track 2 — "SchoolDay" (music2.wav)
+  Artist: KiluaBoy
+  Recording licence: CC0 1.0 Universal Public Domain Dedication,
+    as stated on the track's source page.
+  Source page: https://nullrights.com/track/zo3kl0smwl
+    (originally published on OpenGameArt)
+  Conversion: opening 76 s, 9 s loop crossfade, RMS matched to
+    track 1 (delta 0.0 dB), peak -2.7 dBFS.
+
+Track 3 — "Morning Sky" (music3.wav)
+  Artist: Centurion_of_war (piano version of "Morning Sky")
+  Recording licence: CC0 1.0 Universal Public Domain Dedication,
+    as stated on the track's source page.
+  Source page: https://opengameart.org/content/morning-sky
+  Conversion: opening 118 s, 7.5 s loop crossfade, RMS matched to
+    track 1 (delta 0.0 dB), peak -4.2 dBFS.
+
+Track 4 — "ThroughSea" (music4.wav)
+  Artist: KiluaBoy
+  Recording licence: CC0 1.0 Universal Public Domain Dedication,
+    as stated on the track's source page.
+  Source page: https://nullrights.com/track/hux1m3julk
+    (originally published on OpenGameArt)
+  Conversion: seamless loop, 19.2 s — the section from 16.2 s
+    to 35.4 s of the piece, its loop points found by
+    PyMusicLooper (chroma-based loop detection) and approved by
+    the owner's ear; 0.05 s de-click at the join, RMS matched
+    to track 1 (delta 0.0 dB), peak -8.2 dBFS.
+
+Track 5 — "A New Town" (music5.wav)
+  Artist: The Cynic Project (cynicmusic)
+  Recording licence: CC0 1.0 Universal Public Domain Dedication,
+    as stated on the track's source page.
+  Source page: https://opengameart.org/content/a-new-town-rpg-theme
+  Conversion: seamless loop, 28.8 s — the section from 22.9 s
+    to 51.7 s of the piece, its loop points found by
+    PyMusicLooper (chroma-based loop detection) and approved by
+    the owner's ear; 0.45 s phase-aligned de-click at the join,
+    RMS matched to track 1 (delta 0.0 dB), peak -3.2 dBFS.
+
+Note on licences: a public-domain composition does not by itself
+make a recording public domain. For every track above, the
+*recording itself* is CC0, as stated on its source page.
+
+History: tracks 2-5 in v1.91 (Satie, Chopin, Beethoven and Bach
+recordings via Musopen/Wikimedia Commons) were replaced by the
+set above at the owner's direction — the classical recordings
+read as meme-adjacent to him, and the current set is one family
+of gentle-keys CC0 pieces chosen by ear over five audition
+rounds.

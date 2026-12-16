@@ -1,0 +1,11 @@
+newmtl frame_m0
+Kd 1.000 1.000 1.000
+map_Kd textures/room_frame_m0.bmp
+map_arm textures/room_frame_m0_arm.bmp
+map_nor textures/room_frame_m0_nor.bmp
+
+newmtl frame_m1
+Kd 1.000 1.000 1.000
+map_Kd textures/room_frame_m1.bmp
+map_arm textures/room_frame_m1_arm.bmp
+map_nor textures/room_frame_m1_nor.bmp
